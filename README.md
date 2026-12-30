@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Amarsing 👋
 
-<!--
-**Amarsingofficial1/Amarsingofficial1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building creative digital projects and exploring new tools and technologies. This space is where I share my work, experiments, and learning journey.
+
+## What I'm Working On
+
+- Creative content and animation projects
+- Learning and experimenting with new digital tools
+- Building projects step by step and improving them over time
+
+## Connect With Me
+
+- GitHub: [@Amarsingofficial1](https://github.com/Amarsingofficial1)
+
+---
+
+Thanks for visiting my profile.
